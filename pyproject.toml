@@ -1,0 +1,28 @@
+[project]
+name = "faqy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.12.0",
+    "huggingface-hub[cli]>=0.35.1",
+    "llama-index>=0.14.2",
+    "llama-index-embeddings-ollama>=0.8.3",
+    "llama-index-llms-ollama>=0.7.4",
+    "llama-index-vector-stores-faiss>=0.5.1",
+    "ollama>=0.5.4",
+    "openai>=1.108.2",
+    "pytest>=8.4.2",
+    "python-dotenv>=1.1.1",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.1.1",
+    "streamlit>=1.49.1",
+    "torch>=2.8.0",
+    "transformers>=4.56.2",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [
+  "."
+]
