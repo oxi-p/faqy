@@ -62,8 +62,8 @@ The application consists of four main pages:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
-    cd <repository-name>
+    git clone git@github.com:oxi-p/faqy.git
+    cd faqy
     ```
 
 2.  **Create a virtual environment and install dependencies:**
